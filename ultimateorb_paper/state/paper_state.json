@@ -1,24 +1,9 @@
 {
   "capital": 10000.0,
-  "cash": 9890.0,
-  "equity": 9890.0,
-  "realized_pnl": -110.0,
-  "positions": [
-    {
-      "id": "d61fadc54077",
-      "direction": "short",
-      "entry_price": 26930.0,
-      "target_price": 26923.4,
-      "stop_price": 26940.0,
-      "target_points": 6.6,
-      "stop_points": 10.0,
-      "contracts": 1,
-      "opened_at": "2026-12-04T12:20:00-06:00",
-      "last_price": 26930.0,
-      "unrealized_points": 0.0,
-      "unrealized_usd": 0.0
-    }
-  ],
+  "cash": 9868.1,
+  "equity": 9868.1,
+  "realized_pnl": -131.9,
+  "positions": [],
   "trades": [
     {
       "id": "8b87b87d312a",
@@ -211,6 +196,22 @@
       "net_points": -10.95,
       "net_usd": -21.9,
       "reason": "stop"
+    },
+    {
+      "id": "d61fadc54077",
+      "direction": "short",
+      "entry_price": 26930.0,
+      "exit_price": 26940.0,
+      "target_price": 26923.4,
+      "stop_price": 26940.0,
+      "contracts": 1,
+      "opened_at": "2026-12-04T12:20:00-06:00",
+      "closed_at": "2026-12-04T12:25:00-06:00",
+      "gross_points": -10.0,
+      "commission_points": 0.95,
+      "net_points": -10.95,
+      "net_usd": -21.9,
+      "reason": "stop"
     }
   ],
   "equity_curve": [
@@ -265,9 +266,13 @@
     {
       "timestamp": "2026-12-03T16:14:00.188186+00:00",
       "equity": 9890.0
+    },
+    {
+      "timestamp": "2026-12-04T18:37:43.731959+00:00",
+      "equity": 9868.1
     }
   ],
-  "last_update": "2026-12-04T18:31:41.171061+00:00",
-  "last_price": 26930.0,
+  "last_update": "2026-12-04T18:37:43.731948+00:00",
+  "last_price": 26980.25,
   "last_entry_session": "2026-12-04"
 }
