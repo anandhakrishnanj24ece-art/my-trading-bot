@@ -11,7 +11,7 @@
       "equity": 50000.0
     }
   ],
-  "last_update": "2026-12-04T21:21:40.189702+00:00",
+  "last_update": "2026-12-08T02:46:17.635711+00:00",
   "last_price": null,
   "last_decision": "heartbeat",
   "last_reason": "outside entry window",
@@ -25,5 +25,5 @@
     "max_lots": 50.0,
     "point_value": 1.0
   },
-  "asof": "2026-12-04T21:21:38.782047+00:00"
+  "asof": "2026-12-08T02:46:16.257211+00:00"
 }
