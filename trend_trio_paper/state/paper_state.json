@@ -1,28 +1,9 @@
 {
   "capital": 50000.0,
-  "cash": 49963.89,
-  "equity": 49963.89,
-  "realized_pnl": -36.11,
-  "positions": [
-    {
-      "direction": "long",
-      "direction_sign": 1,
-      "entry_price": 27080.942,
-      "stop_price": null,
-      "target_price": null,
-      "risk_points": 0.0,
-      "contracts": 1,
-      "contract": "USATECH.IDX/USD (MNQ-equivalent)",
-      "source": "at2",
-      "source_detail": "AlphaTrend 2m buy / ADX 32.9",
-      "entry_time": "2026-12-17T15:53:00+00:00",
-      "signal_time": "2026-12-17T15:50:00+00:00",
-      "last_check_time": "2026-12-17T15:54:00+00:00",
-      "last_price": 27080.942,
-      "unrealized_points": 0.0,
-      "unrealized_usd": 0.0
-    }
-  ],
+  "cash": 50322.18,
+  "equity": 50322.18,
+  "realized_pnl": 322.18,
+  "positions": [],
   "trades": [
     {
       "strategy": "Trend Trio",
@@ -42,6 +23,25 @@
       "r_gross": null,
       "r_net": null,
       "reason": "Chandelier 4m turns down"
+    },
+    {
+      "strategy": "Trend Trio",
+      "source": "at2",
+      "direction": "long",
+      "entry_time": "2026-12-17T15:53:00+00:00",
+      "signal_time": "2026-12-17T15:50:00+00:00",
+      "closed_at": "2026-12-17T19:06:00+00:00",
+      "entry_price": 27080.942,
+      "exit_price": 27262.086,
+      "stop_price": null,
+      "target_price": null,
+      "gross_points": 181.144,
+      "net_points": 179.144,
+      "gross_usd": 362.29,
+      "net_usd": 358.29,
+      "r_gross": null,
+      "r_net": null,
+      "reason": "AlphaTrend 2m opposite signal"
     }
   ],
   "equity_curve": [
@@ -52,11 +52,15 @@
     {
       "timestamp": "2026-11-24T07:28:00+00:00",
       "equity": 49963.89
+    },
+    {
+      "timestamp": "2026-12-17T19:06:00+00:00",
+      "equity": 50322.18
     }
   ],
-  "last_update": "2026-12-17T15:54:24.409455+00:00",
-  "last_price": 27080.942,
-  "last_decision": "open",
-  "last_reason": "at2 long signal 10:50",
-  "last_exit_time": "2026-11-24T07:28:00+00:00"
+  "last_update": "2026-12-17T20:19:38.019316+00:00",
+  "last_price": 27262.086,
+  "last_decision": "exit",
+  "last_reason": "AlphaTrend 2m opposite signal",
+  "last_exit_time": "2026-12-17T19:06:00+00:00"
 }

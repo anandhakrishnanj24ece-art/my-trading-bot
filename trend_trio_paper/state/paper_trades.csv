@@ -1,2 +1,3 @@
 strategy,source,direction,entry_time,signal_time,closed_at,entry_price,exit_price,stop_price,target_price,gross_points,net_points,gross_usd,net_usd,r_gross,r_net,reason
 Trend Trio,uma,long,2026-11-24T04:05:00+00:00,2026-11-24T04:04:00+00:00,2026-11-24T07:28:00+00:00,26759.675,26743.619,,,-16.056,-18.056,-32.11,-36.11,,,Chandelier 4m turns down
+Trend Trio,at2,long,2026-12-17T15:53:00+00:00,2026-12-17T15:50:00+00:00,2026-12-17T19:06:00+00:00,27080.942,27262.086,,,181.144,179.144,362.29,358.29,,,AlphaTrend 2m opposite signal
