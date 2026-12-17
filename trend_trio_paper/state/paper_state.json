@@ -3,7 +3,26 @@
   "cash": 49963.89,
   "equity": 49963.89,
   "realized_pnl": -36.11,
-  "positions": [],
+  "positions": [
+    {
+      "direction": "long",
+      "direction_sign": 1,
+      "entry_price": 27080.942,
+      "stop_price": null,
+      "target_price": null,
+      "risk_points": 0.0,
+      "contracts": 1,
+      "contract": "USATECH.IDX/USD (MNQ-equivalent)",
+      "source": "at2",
+      "source_detail": "AlphaTrend 2m buy / ADX 32.9",
+      "entry_time": "2026-12-17T15:53:00+00:00",
+      "signal_time": "2026-12-17T15:50:00+00:00",
+      "last_check_time": "2026-12-17T15:54:00+00:00",
+      "last_price": 27080.942,
+      "unrealized_points": 0.0,
+      "unrealized_usd": 0.0
+    }
+  ],
   "trades": [
     {
       "strategy": "Trend Trio",
@@ -35,9 +54,9 @@
       "equity": 49963.89
     }
   ],
-  "last_update": "2026-11-24T14:49:23.867666+00:00",
-  "last_price": 26743.619,
-  "last_decision": "exit",
-  "last_reason": "Chandelier 4m turns down",
+  "last_update": "2026-12-17T15:54:24.409455+00:00",
+  "last_price": 27080.942,
+  "last_decision": "open",
+  "last_reason": "at2 long signal 10:50",
   "last_exit_time": "2026-11-24T07:28:00+00:00"
 }
