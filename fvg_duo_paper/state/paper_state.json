@@ -11,14 +11,15 @@
       "equity": 50000.0
     }
   ],
-  "last_update": "2026-12-21T21:26:03.739676+00:00",
+  "last_update": "2026-12-22T19:48:37.343048+00:00",
   "last_price": null,
-  "last_decision": "heartbeat",
-  "last_reason": "outside entry window",
+  "last_decision": "skip",
+  "last_reason": "OD signal 09:50 missed by 298.6 min",
   "od_days": [
     "2026-11-13",
     "2026-12-03",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-22"
   ],
   "config": {
     "rr": 0.625,
@@ -26,5 +27,5 @@
     "max_lots": 50.0,
     "point_value": 1.0
   },
-  "asof": "2026-12-21T21:26:02.161001+00:00"
+  "asof": "2026-12-22T19:48:35.794490+00:00"
 }
