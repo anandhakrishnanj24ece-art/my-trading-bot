@@ -1,28 +1,9 @@
 {
   "capital": 50000.0,
-  "cash": 50322.18,
-  "equity": 50322.18,
-  "realized_pnl": 322.18,
-  "positions": [
-    {
-      "direction": "long",
-      "direction_sign": 1,
-      "entry_price": 27905.497,
-      "stop_price": null,
-      "target_price": null,
-      "risk_points": 0.0,
-      "contracts": 1,
-      "contract": "USATECH.IDX/USD (MNQ-equivalent)",
-      "source": "uma",
-      "source_detail": "Ultimate MA 4m turns green / EMA38>62",
-      "entry_time": "2026-12-24T07:54:00+00:00",
-      "signal_time": "2026-12-24T07:52:00+00:00",
-      "last_check_time": "2026-12-24T07:55:00+00:00",
-      "last_price": 27905.497,
-      "unrealized_points": 0.0,
-      "unrealized_usd": 0.0
-    }
-  ],
+  "cash": 50391.14,
+  "equity": 50391.14,
+  "realized_pnl": 391.14,
+  "positions": [],
   "trades": [
     {
       "strategy": "Trend Trio",
@@ -61,6 +42,25 @@
       "r_gross": null,
       "r_net": null,
       "reason": "AlphaTrend 2m opposite signal"
+    },
+    {
+      "strategy": "Trend Trio",
+      "source": "uma",
+      "direction": "long",
+      "entry_time": "2026-12-24T07:54:00+00:00",
+      "signal_time": "2026-12-24T07:52:00+00:00",
+      "closed_at": "2026-12-24T12:04:00+00:00",
+      "entry_price": 27905.497,
+      "exit_price": 27941.976,
+      "stop_price": null,
+      "target_price": null,
+      "gross_points": 36.479,
+      "net_points": 34.479,
+      "gross_usd": 72.96,
+      "net_usd": 68.96,
+      "r_gross": null,
+      "r_net": null,
+      "reason": "Chandelier 4m turns down"
     }
   ],
   "equity_curve": [
@@ -75,11 +75,15 @@
     {
       "timestamp": "2026-12-17T19:06:00+00:00",
       "equity": 50322.18
+    },
+    {
+      "timestamp": "2026-12-24T12:04:00+00:00",
+      "equity": 50391.14
     }
   ],
-  "last_update": "2026-12-24T07:55:53.437017+00:00",
-  "last_price": 27905.497,
-  "last_decision": "open",
-  "last_reason": "uma long signal 02:52",
-  "last_exit_time": "2026-12-17T19:06:00+00:00"
+  "last_update": "2026-12-24T15:31:34.119535+00:00",
+  "last_price": 27941.976,
+  "last_decision": "exit",
+  "last_reason": "Chandelier 4m turns down",
+  "last_exit_time": "2026-12-24T12:04:00+00:00"
 }
