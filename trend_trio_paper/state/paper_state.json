@@ -3,7 +3,26 @@
   "cash": 50322.18,
   "equity": 50322.18,
   "realized_pnl": 322.18,
-  "positions": [],
+  "positions": [
+    {
+      "direction": "long",
+      "direction_sign": 1,
+      "entry_price": 27905.497,
+      "stop_price": null,
+      "target_price": null,
+      "risk_points": 0.0,
+      "contracts": 1,
+      "contract": "USATECH.IDX/USD (MNQ-equivalent)",
+      "source": "uma",
+      "source_detail": "Ultimate MA 4m turns green / EMA38>62",
+      "entry_time": "2026-12-24T07:54:00+00:00",
+      "signal_time": "2026-12-24T07:52:00+00:00",
+      "last_check_time": "2026-12-24T07:55:00+00:00",
+      "last_price": 27905.497,
+      "unrealized_points": 0.0,
+      "unrealized_usd": 0.0
+    }
+  ],
   "trades": [
     {
       "strategy": "Trend Trio",
@@ -58,9 +77,9 @@
       "equity": 50322.18
     }
   ],
-  "last_update": "2026-12-17T20:19:38.019316+00:00",
-  "last_price": 27262.086,
-  "last_decision": "exit",
-  "last_reason": "AlphaTrend 2m opposite signal",
+  "last_update": "2026-12-24T07:55:53.437017+00:00",
+  "last_price": 27905.497,
+  "last_decision": "open",
+  "last_reason": "uma long signal 02:52",
   "last_exit_time": "2026-12-17T19:06:00+00:00"
 }
