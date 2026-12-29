@@ -1,7 +1,7 @@
 {
   "capital": 10000.0,
   "cash": 9836.3,
-  "equity": 9836.3,
+  "equity": 9845.3,
   "realized_pnl": -163.7,
   "positions": [
     {
@@ -14,9 +14,9 @@
       "stop_points": 10.0,
       "contracts": 1,
       "opened_at": "2026-12-29T11:30:00-06:00",
-      "last_price": 28073.25,
-      "unrealized_points": 0.0,
-      "unrealized_usd": 0.0
+      "last_price": 28068.75,
+      "unrealized_points": 4.5,
+      "unrealized_usd": 9.0
     }
   ],
   "trades": [
@@ -405,9 +405,13 @@
     {
       "timestamp": "2026-12-28T20:33:05.020599+00:00",
       "equity": 9836.3
+    },
+    {
+      "timestamp": "2026-12-29T17:49:16.522596+00:00",
+      "equity": 9845.3
     }
   ],
-  "last_update": "2026-12-29T17:43:14.257974+00:00",
-  "last_price": 28073.25,
+  "last_update": "2026-12-29T17:49:16.522587+00:00",
+  "last_price": 28068.75,
   "last_entry_session": "2026-12-29"
 }
